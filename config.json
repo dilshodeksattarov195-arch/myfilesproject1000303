@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "userpecrypt",
+        "uuid": 2731545,
+        "checksum": "i45de"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
